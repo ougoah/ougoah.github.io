@@ -31,7 +31,7 @@ redirect_from:
 <div id="ai" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.4em; font-weight:600;">AI</span></div>
 
 * <span class="pub-year">2026</span> Direct access attention: Associative recall at a fraction of the compute of softmax, linear attention and state-space models (with S. Dennis, R. Patil, and K. Shabahang)  
-[arXiv](https://arxiv.org/abs/2611.38402)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;<span class="pub-new">new</span>
+[arXiv](https://arxiv.org/abs/2611.38402)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;
 
 * <span class="pub-year">2026</span> Forward pass domain adaptation (without cross-layer backpropagation) (with R. Patil, S. Dennis, and K. Shabahang)  
 [arXiv](https://arxiv.org/abs/2608.14563)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;
@@ -67,10 +67,10 @@ In <span style="font-weight:410">Perspectives on Scalar Curvature</span>, Eds. M
 <span style="font-size:1.2em; font-weight:300; color:#4A78B5;">Research articles</span>  
 
 * <span class="pub-year">2026</span> Quantitative K-homology of uniform Roe algebras (with C. Wang and G. Yu)  
-[arXiv](https://arxiv.org/abs/2610.34050)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;<span class="pub-new">new</span>
+[arXiv](https://arxiv.org/abs/2610.34050)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;
 
 * <span class="pub-year">2026</span> Higher localised A-hat-genera: a note on disconnected fixed-point sets  
-[arXiv](https://arxiv.org/abs/2610.07833)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;<span class="pub-new">new</span>
+[arXiv](https://arxiv.org/abs/2610.07833)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;
 
 * <span class="pub-year">2026</span> A higher index and rapidly decaying kernels (with P. Hochs and H. Wang)  
 <span style="font-weight:410">Journal of Noncommutative Geometry</span>  
