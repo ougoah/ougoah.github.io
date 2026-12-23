@@ -15,12 +15,8 @@ redirect_from:
 
 <hr style="height:1pt; visibility:hidden;" />
 
-<span style="font-weight:500; color:#4A78B5;">Flags of the world</span>
-
-Would you like to [see](/map.html) a map of the world with flags?
+<a href="/map.html" style="font-weight:500; color:#4A78B5;">Flags of the world</a>
 
 <hr style="height:1pt; visibility:hidden;" />
 
-<span style="font-weight:500; color:#4A78B5;">Memory game</span>
-
-Would you like to [test](/memory.html) your visual memory?
+<a href="/memory.html" style="font-weight:500; color:#4A78B5;">Memory game</a>
