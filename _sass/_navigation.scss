@@ -430,3 +430,17 @@
     }
   }
 }
+/* Narrow screens: tighter spacing so all menu links fit in one row */
+@media screen and (max-width: 600px) {
+  .greedy-nav {
+    font-size: 14px;
+
+    a {
+      margin: 0 0.55rem;
+    }
+  }
+
+  .masthead__menu-item--lg {
+    padding-right: 0.5em;
+  }
+}
