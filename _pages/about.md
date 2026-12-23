@@ -26,8 +26,7 @@ From 2022 to 2026, I was an Assistant Professor at the [Yau Mathematical Science
 
 My papers are listed under [Research](/writing/), and lecture notes for some of my courses are under [Notes](/notes/#lectures).
 
-<video controls playsinline style="max-width:100%; height:auto; border-radius:6px; margin:1em 0;">
+<video controls playsinline style="display:block; max-width:100%; height:auto; border-radius:6px; margin:1em auto;">
   <source src="{{ '/files/Another.mov' | relative_url | uri_escape }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
-<span style="font-size:0.9em; color:#7A7A7A;">Novak Djokovic on the index.</span>
