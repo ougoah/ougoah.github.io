@@ -48,6 +48,10 @@
 
   &--lg {
     padding-right: 2em;
-    font-weight: 500;
+    font-weight: normal;
   }
+}
+
+.greedy-nav .masthead__menu-item--lg a {
+  color: #1f2326;
 }
