@@ -85,7 +85,6 @@ redirect_from:
 <span style="font-weight:410">Pure and Applied Mathematics Quarterly</span>  
 [arXiv](https://arxiv.org/abs/2203.15003)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;[journal](https://dx.doi.org/10.4310/PAMQ.2023.v19.n6.a13)
 
-
 * <span class="pub-year">2023</span> Quantitative K-theory, positive scalar curvature, and band width (with Z. Xie and G. Yu)  
 In <span style="font-weight:410">Perspectives on Scalar Curvature</span>, Eds. M. Gromov, H. B. Lawson  
 [arXiv](https://arxiv.org/abs/2010.01749)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;[book](https://doi.org/10.1142/9789811273230_0021)
