@@ -19,7 +19,7 @@ Lecture notes for some of these courses (Index Theory, Analysis I, Linear Algebr
 
 <hr style="height:1pt; visibility:hidden;" />
 
-<span style="font-weight:500; color:#4A78B5;">At Tsinghua</span>
+<span style="font-size:1.05em; font-weight:500; color:#4A78B5;">At Tsinghua</span>
 
 * Analysis I, Fall 2025 (Qiuzhen College)
 
@@ -36,7 +36,7 @@ Lecture notes for some of these courses (Index Theory, Analysis I, Linear Algebr
 * Linear Algebra for Social Science, Fall 2022
 
 
-<span style="font-weight:500; color:#4A78B5;">At Texas A&M</span>
+<span style="font-size:1.05em; font-weight:500; color:#4A78B5;">At Texas A&M</span>
 
 * Math304 Linear Algebra, Spring 2020
 
