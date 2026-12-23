@@ -1,8 +1,9 @@
 ---
-permalink: /writing/
+permalink: /research/
 title: ""
 author_profile: true
 redirect_from: 
+  - /writing/
   - /writing.html
 ---   
 <style>
