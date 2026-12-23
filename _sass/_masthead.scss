@@ -64,29 +64,38 @@
   .mobile-profile {
     display: flex;
     align-items: center;
-    gap: 14px;
-    padding: 1.2em 1em 0.2em;
+    gap: 12px;
+    padding: 1.2em 1em 0;
     font-family: $sans-serif;
   }
 
   .mobile-profile__avatar {
-    width: 52px;
-    height: 52px;
+    flex: none;
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
     object-fit: cover;
     box-shadow: 0 0 0 1px rgba(0,0,0,0.07), 0 4px 14px rgba(0,0,0,0.08);
   }
 
+  .mobile-profile__text {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
   .mobile-profile__name {
     font-weight: 600;
-    font-size: 1.05em;
-    margin-bottom: 3px;
+    font-size: 1.1em;
+    white-space: nowrap;
   }
 
   .mobile-profile__links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 16px;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 3px 14px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -105,5 +114,9 @@
     i {
       margin-right: 4px;
     }
+  }
+
+  .masthead__inner-wrap {
+    padding-top: 0.6em;
   }
 }
