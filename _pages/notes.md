@@ -15,13 +15,19 @@ redirect_from:
 
 <hr style="height:1pt; visibility:hidden;" />
 
-Lecture notes, short expository notes and journal-club summaries.
-
-<hr style="height:1pt; visibility:hidden;" />
+<div id="lectures" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.4em; font-weight:600;">Lecture notes</span></div>
 
 <span style="font-weight:500; color:#4A78B5;">Index theory</span>
 
 Lecture notes for a graduate course I taught at Qiuzhen College, Tsinghua University, in spring 2024 and 2025. They take a short route from Fredholm operators and the analysis of elliptic operators to a heat-kernel proof of the Atiyah–Singer index theorem for the spin-Dirac operator, via Getzler rescaling. [PDF](/files/index_theory_lecture_notes.pdf)
+
+<hr style="height:1pt; visibility:hidden;" />
+
+<hr style="height:1pt; visibility:hidden;" />
+
+<div id="summaries" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.4em; font-weight:600;">Paper summaries</span></div>
+
+Expository summaries of papers, mostly written for journal club.
 
 <hr style="height:1pt; visibility:hidden;" />
 
