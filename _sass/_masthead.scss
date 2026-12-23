@@ -65,7 +65,9 @@
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 1.2em 1em 0;
+    margin: 0 1em;
+    padding: 1.1em 0 0.8em;
+    border-bottom: 1px solid #e3e5e7;
     font-family: $sans-serif;
   }
 
@@ -117,6 +119,16 @@
   }
 
   .masthead__inner-wrap {
-    padding-top: 0.6em;
+    padding-top: 0.3em;
+    padding-bottom: 0.3em;
+  }
+
+  /* less space between the menu and the page content */
+  #main {
+    margin-top: 0.4em;
+  }
+
+  .page__content > hr:nth-child(-n+3)[style*="visibility:hidden"] {
+    display: none;
   }
 }
