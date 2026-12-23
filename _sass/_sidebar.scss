@@ -253,3 +253,10 @@
     display: none;
   }
 }
+
+/* Smaller profile photo in the desktop sidebar */
+@include breakpoint($large) {
+  .sidebar .author__avatar img {
+    max-width: 140px;
+  }
+}
