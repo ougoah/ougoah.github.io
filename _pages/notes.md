@@ -25,7 +25,7 @@ Lecture notes for a graduate course I taught at Qiuzhen College, Tsinghua Univer
 
 <span style="font-weight:500; color:#4A78B5;">C*-algebras</span>
 
-Lecture notes for an introductory graduate course I taught at Tsinghua University in spring 2023: spectral theory, Gelfand duality for commutative C*-algebras, the continuous functional calculus, positivity and approximate units, ending with group C*-algebras and the Fourier transform for locally compact abelian groups. [PDF](/files/cstar_algebras_lecture_notes.pdf)
+Lecture notes for an introductory graduate course I taught at Tsinghua University in spring 2023: spectral theory, Gelfand duality for commutative C\*-algebras, the continuous functional calculus, positivity and approximate units, ending with group C\*-algebras and the Fourier transform for locally compact abelian groups. [PDF](/files/cstar_algebras_lecture_notes.pdf)
 
 <hr style="height:1pt; visibility:hidden;" />
 

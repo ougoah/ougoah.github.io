@@ -15,7 +15,7 @@ redirect_from:
 
 <hr style="height:1pt; visibility:hidden;" />
 
-Lecture notes for some of these courses (Index Theory, Analysis I, Linear Algebra and C*-algebras) are available on the [Notes](/notes/#lectures) page.
+Lecture notes for some of these courses (Index Theory, Analysis I, Linear Algebra and C\*-algebras) are available on the [Notes](/notes/#lectures) page.
 
 <hr style="height:1pt; visibility:hidden;" />
 
@@ -31,7 +31,7 @@ Lecture notes for some of these courses (Index Theory, Analysis I, Linear Algebr
 
 * Linear Algebra for Social Science, Fall 2023
 
-* C*-algebras, Spring 2023
+* C\*-algebras, Spring 2023
 
 * Linear Algebra for Social Science, Fall 2022
 
