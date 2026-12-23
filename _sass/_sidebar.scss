@@ -257,6 +257,8 @@
 /* Smaller profile photo in the desktop sidebar */
 @include breakpoint($large) {
   .sidebar .author__avatar img {
+    display: block;
     max-width: 140px;
+    margin: 0 auto;
   }
 }
