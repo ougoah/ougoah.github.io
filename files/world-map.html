@@ -216,6 +216,45 @@
         .dropdown-item:last-child {
             border-radius: 0 0 6px 6px;
         }
+
+        /* Phones: stack the controls, map and country box instead of overlapping them */
+        @media (max-width: 700px) {
+            body {
+                padding: 8px;
+            }
+            .container {
+                padding: 12px;
+                border-width: 3px;
+            }
+            .search-container {
+                margin: 4px auto 12px auto;
+            }
+            .zoom-controls {
+                position: static;
+                transform: none;
+                flex-direction: row;
+                justify-content: center;
+                margin-bottom: 8px;
+            }
+            .zoom-btn {
+                width: 36px;
+                height: 36px;
+                font-size: 20px;
+            }
+            .map-container {
+                width: 100%;
+                margin: 0 auto;
+            }
+            #svg-container svg {
+                width: 100% !important;
+            }
+            .country-info {
+                position: static;
+                max-width: none;
+                margin-top: 12px;
+                text-align: center;
+            }
+        }
     </style>
 </head>
 <body>
