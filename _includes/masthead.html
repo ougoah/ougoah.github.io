@@ -10,6 +10,7 @@
       {% if author.email %}<li><a class="mp-email" href="mailto:{{ author.email }}" title="Email" aria-label="Email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a></li>{% endif %}
       {% if author.googlescholar %}<li><a class="mp-scholar" href="{{ author.googlescholar }}" title="Google Scholar" aria-label="Google Scholar"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i></a></li>{% endif %}
       {% if author.orcid %}<li><a class="mp-orcid" href="{{ author.orcid }}" title="ORCID" aria-label="ORCID"><i class="ai ai-orcid ai-fw" aria-hidden="true"></i></a></li>{% endif %}
+      {% if author.linkedin %}<li><a class="mp-linkedin" href="https://www.linkedin.com/in/{{ author.linkedin }}" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i></a></li>{% endif %}
     </ul>
   </div>
   <details class="mp-menu">
