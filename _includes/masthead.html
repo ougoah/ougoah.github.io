@@ -3,9 +3,9 @@
 {% if page.author_profile or layout.author_profile %}
 {% assign author = site.author %}
 <div class="mobile-profile">
-  <img class="mobile-profile__avatar" src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" alt="{{ author.name }}">
+  <a href="{{ base_path }}/" class="mobile-profile__home"><img class="mobile-profile__avatar" src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" alt="{{ author.name }}"></a>
   <div class="mobile-profile__text">
-    <div class="mobile-profile__name">{{ author.name }}</div>
+    <div class="mobile-profile__name"><a href="{{ base_path }}/">{{ author.name }}</a></div>
     <ul class="mobile-profile__links">
       {% if author.email %}<li><a class="mp-email" href="mailto:{{ author.email }}" title="Email" aria-label="Email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a></li>{% endif %}
       {% if author.googlescholar %}<li><a class="mp-scholar" href="{{ author.googlescholar }}" title="Google Scholar" aria-label="Google Scholar"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i></a></li>{% endif %}
