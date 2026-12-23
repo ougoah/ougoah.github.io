@@ -15,7 +15,7 @@ redirect_from:
 
 <hr style="height:1pt; visibility:hidden;" />
 
-<div id="lectures" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.4em; font-weight:600;">Lecture notes</span></div>
+<div id="lectures" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.25em; font-weight:600;">Lecture notes</span></div>
 
 <span style="font-weight:500; color:#4A78B5;">Index theory</span>&nbsp;<span style="color:#E7E7E7;">|</span>&nbsp;[PDF](/files/index_theory_lecture_notes.pdf)
 
@@ -43,7 +43,7 @@ Lecture notes for a first course in linear algebra I taught at Tsinghua Universi
 
 <hr style="height:1pt; visibility:hidden;" />
 
-<div id="summaries" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.4em; font-weight:600;">Paper summaries</span></div>
+<div id="summaries" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.25em; font-weight:600;">Paper summaries</span></div>
 
 Expository summaries of papers, mostly written for journal club.
 
