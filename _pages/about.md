@@ -16,7 +16,7 @@ redirect_from:
 
 <span style="font-size:1.05em; font-style:italic; color:#7A7A7A;">Mathematician · Tinkerer</span>
 
-I am a mathematician, currently an AI Scientist at [i14](https://i14.ai) in Melbourne. My research spans machine learning and pure mathematics.
+I am a mathematician and AI scientist based in Melbourne, currently at [i14](https://i14.ai). My research spans machine learning and pure mathematics.
 
 In machine learning, I study the foundations of language models, especially attention and memory in sequence models, associative recall, and how models acquire and consolidate knowledge.
 
