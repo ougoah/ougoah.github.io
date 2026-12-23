@@ -15,6 +15,10 @@ redirect_from:
 
 <hr style="height:1pt; visibility:hidden;" />
 
+Lecture notes for some of these courses (Index Theory, Analysis I, Linear Algebra and C*-algebras) are available on the [Notes](/notes/#lectures) page.
+
+<hr style="height:1pt; visibility:hidden;" />
+
 <span style="font-weight:500; color:#4A78B5;">At Tsinghua</span>
 
 * Analysis I, Fall 2025 (Qiuzhen College)
