@@ -17,6 +17,4 @@ redirect_from:
 
 <a href="/map.html" style="font-weight:500; color:#4A78B5;">Flags of the world</a>
 
-<hr style="height:1pt; visibility:hidden;" />
-
 <a href="/memory.html" style="font-weight:500; color:#4A78B5;">Memory game</a>
