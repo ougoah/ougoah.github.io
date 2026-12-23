@@ -433,10 +433,10 @@
 /* Narrow screens: tighter spacing so all menu links fit in one row */
 @media screen and (max-width: 600px) {
   .greedy-nav {
-    font-size: 14px;
+    font-size: 13px;
 
     a {
-      margin: 0 0.55rem;
+      margin: 0 0.4rem;
     }
   }
 
