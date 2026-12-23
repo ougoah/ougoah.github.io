@@ -18,7 +18,7 @@ redirect_from:
 
 I am a mathematician and AI scientist based in Melbourne, currently at [i14](https://i14.ai). My research spans machine learning and pure mathematics.
 
-In machine learning, I study the foundations of language models, especially attention and memory in sequence models, associative recall, and how models acquire and consolidate knowledge.
+In machine learning, I study the foundations of language models, especially attention and memory, and how these models acquire understanding.
 
 In pure mathematics, I work on index theory, K-theory, and their connections to geometry, topology, and group theory.
 
