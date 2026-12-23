@@ -23,6 +23,24 @@ Lecture notes for a graduate course I taught at Qiuzhen College, Tsinghua Univer
 
 <hr style="height:1pt; visibility:hidden;" />
 
+<span style="font-weight:500; color:#4A78B5;">C*-algebras</span>
+
+Lecture notes for an introductory graduate course I taught at Tsinghua University in spring 2023: spectral theory, Gelfand duality for commutative C*-algebras, the continuous functional calculus, positivity and approximate units, ending with group C*-algebras and the Fourier transform for locally compact abelian groups. [PDF](/files/cstar_algebras_lecture_notes.pdf)
+
+<hr style="height:1pt; visibility:hidden;" />
+
+<span style="font-weight:500; color:#4A78B5;">Analysis I</span>
+
+Lecture notes for a first course in rigorous analysis I taught at Qiuzhen College, Tsinghua University, in autumn 2025. They start from the construction of the real numbers and cover metric spaces, sequences and series, continuity, differentiation, Riemann–Stieltjes integration, uniform convergence, power and Fourier series, and analysis in several variables up to differential forms and Stokes' theorem. [PDF](/files/analysis_lecture_notes.pdf)
+
+<hr style="height:1pt; visibility:hidden;" />
+
+<span style="font-weight:500; color:#4A78B5;">Linear algebra</span>
+
+Lecture notes for a first course in linear algebra I taught at Tsinghua University in autumn 2023, from linear systems and matrices through vector spaces, linear maps, orthogonality and least squares to eigenvalues, diagonalisation and minimal polynomials. [PDF](/files/linear_algebra_lecture_notes.pdf)
+
+<hr style="height:1pt; visibility:hidden;" />
+
 <hr style="height:1pt; visibility:hidden;" />
 
 <div id="summaries" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.4em; font-weight:600;">Paper summaries</span></div>
