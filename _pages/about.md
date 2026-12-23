@@ -18,11 +18,7 @@ redirect_from:
 
 I am an AI Scientist at [i14](https://i14.ai) in Melbourne, where I work on the foundations of language models: attention and memory in sequence models, associative recall, and how models acquire and consolidate knowledge.
 
-From March 2022 to February 2026 I was an Assistant Professor at the [Yau Mathematical Sciences Center](https://ymsc.tsinghua.edu.cn/en/) (YMSC), Tsinghua University, in Beijing.
-
-Prior to this, I was a postdoc at [Texas A&M University](https://artsci.tamu.edu/mathematics/) working with [Guoliang Yu](https://artsci.tamu.edu/mathematics/contact/profiles/guoliang-yu.html). I received my Ph.D. in December 2018 from the University of Adelaide under the direction of [Mathai Varghese](https://adelaide.edu.au/people/mathai.varghese) and [Hang Wang](https://pure.ecnu.edu.cn/en/persons/hang-wang-2/).
-
-My mathematical interests are in index theory, K-theory, and their connections to geometry, topology, and group theory.
+Before moving to AI, I was a pure mathematician working on index theory, K-theory, and their connections to geometry, topology, and group theory. From March 2022 to February 2026 I was an Assistant Professor at the [Yau Mathematical Sciences Center](https://ymsc.tsinghua.edu.cn/en/) (YMSC), Tsinghua University, in Beijing. Before that I was a postdoc at [Texas A&M University](https://artsci.tamu.edu/mathematics/) working with [Guoliang Yu](https://artsci.tamu.edu/mathematics/contact/profiles/guoliang-yu.html), and I received my Ph.D. in December 2018 from the University of Adelaide under the direction of [Mathai Varghese](https://adelaide.edu.au/people/mathai.varghese) and [Hang Wang](https://pure.ecnu.edu.cn/en/persons/hang-wang-2/).
 
 Papers are listed under [Research](/writing/), and lecture notes for some of my courses are under [Notes](/notes/#lectures).
 
