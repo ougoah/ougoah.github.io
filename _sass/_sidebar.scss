@@ -237,3 +237,59 @@
     }
   }
 }
+
+/* Always show the profile links (the theme's JS hides them on narrow screens) */
+.author__urls {
+  display: block !important;
+
+  @include breakpoint($large) {
+    display: inline-block !important;
+  }
+}
+
+/* Narrow screens: name on one line, links in a row below instead of a Follow dropdown */
+@media screen and (max-width: 924px) {
+  .author__content {
+    vertical-align: middle;
+    padding-left: 15px;
+    padding-right: 0;
+  }
+
+  .author__name {
+    white-space: nowrap;
+  }
+
+  .author__urls-wrapper {
+    display: block;
+    padding-top: 10px;
+    cursor: default;
+  }
+
+  .author__urls {
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    z-index: auto;
+
+    &:before,
+    &:after {
+      display: none;
+    }
+
+    li {
+      display: inline-block;
+      margin-right: 1em;
+      font-size: $type-size-6;
+    }
+
+    a {
+      display: inline;
+      margin-bottom: 0;
+      padding: 0;
+      font-size: inherit;
+    }
+  }
+}
