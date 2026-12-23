@@ -28,7 +28,7 @@ redirect_from:
 
 <hr style="height:1pt; visibility:hidden;" />
 
-<div id="ai" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.4em; font-weight:600;">AI</span></div>
+<div id="ai" style="border-left:3px solid #888; padding-left:0.6em; margin:0 0 1.2em 0;"><span style="font-size:1.4em; font-weight:600;">Machine learning</span></div>
 
 * <span class="pub-year">2026</span> Linear attention has superlinear capacity (with S. Hardikar, S. Dennis, R. Patil, and K. Shabahang)  
 [arXiv](https://arxiv.org/abs/2612.03155)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;
