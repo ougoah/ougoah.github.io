@@ -60,14 +60,6 @@ redirect_from:
 
 <div id="mathematics" style="margin:0 0 1.2em 0;"><span style="font-size:1.25em; font-weight:600;">Mathematics</span></div>
 
-<span style="font-size:1.05em; font-weight:500; color:#4A78B5;">Book chapters</span>  
-
-* <span class="pub-year">2023</span> Quantitative K-theory, positive scalar curvature, and band width (with Z. Xie and G. Yu)  
-In <span style="font-weight:410">Perspectives on Scalar Curvature</span>, Eds. M. Gromov, H. B. Lawson  
-[arXiv](https://arxiv.org/abs/2010.01749)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;[book](https://doi.org/10.1142/9789811273230_0021)
-<hr style="height:1pt; visibility:hidden;" />
-
-
 <span style="font-size:1.05em; font-weight:500; color:#4A78B5;">Research articles</span>  
 
 * <span class="pub-year">2026</span> Quantitative K-homology of uniform Roe algebras (with C. Wang and G. Yu)  
@@ -92,6 +84,11 @@ In <span style="font-weight:410">Perspectives on Scalar Curvature</span>, Eds. M
 * <span class="pub-year">2023</span> Covering complexity, scalar curvature, and quantitative K-theory (with G. Yu)  
 <span style="font-weight:410">Pure and Applied Mathematics Quarterly</span>  
 [arXiv](https://arxiv.org/abs/2203.15003)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;[journal](https://dx.doi.org/10.4310/PAMQ.2023.v19.n6.a13)
+
+
+* <span class="pub-year">2023</span> Quantitative K-theory, positive scalar curvature, and band width (with Z. Xie and G. Yu)  
+In <span style="font-weight:410">Perspectives on Scalar Curvature</span>, Eds. M. Gromov, H. B. Lawson  
+[arXiv](https://arxiv.org/abs/2010.01749)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;[book](https://doi.org/10.1142/9789811273230_0021)
 
 * <span class="pub-year">2024</span> An equivariant Poincaré duality for proper cocompact actions by matrix groups (with V. Mathai)   
 <span style="font-weight:410">Journal of Noncommutive Geometry</span>  
