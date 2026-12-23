@@ -398,3 +398,10 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+/* Narrower text column on larger screens, for a more comfortable line length */
+@include breakpoint($large) {
+  .page .page__inner-wrap {
+    max-width: 680px;
+  }
+}
