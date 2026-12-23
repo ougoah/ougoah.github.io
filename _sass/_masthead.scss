@@ -93,27 +93,27 @@
   }
 
   .mobile-profile__links {
-    display: grid;
-    grid-template-columns: auto auto;
-    gap: 3px 14px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
     margin: 0;
     padding: 0;
     list-style: none;
-    font-size: $type-size-6;
+    font-size: 21px;
+    line-height: 1;
 
     li {
       margin: 0;
-      white-space: nowrap;
     }
 
     a {
-      color: inherit;
+      display: block;
       text-decoration: none;
     }
 
-    i {
-      margin-right: 4px;
-    }
+    .mp-email   { color: #D14836; }
+    .mp-scholar { color: #4285F4; }
+    .mp-orcid   { color: #A6CE39; }
   }
 
   .masthead__inner-wrap {
