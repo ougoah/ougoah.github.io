@@ -16,15 +16,18 @@ redirect_from:
 
 <span style="font-size:1.05em; font-style:italic; color:#7A7A7A;">Mathematician · Tinkerer</span>
 
-I am an AI Scientist at [i14](https://i14.ai) in Melbourne.
+I am an AI Scientist at [i14](https://i14.ai) in Melbourne, where I work on the foundations of language models: attention and memory in sequence models, associative recall, and how models acquire and consolidate knowledge.
 
-From March 2022 - February 2026 I was an Assistant Professor at the Yau Mathematical Sciences Center (YMSC), at Tsinghua University in Beijing.
+From March 2022 to February 2026 I was an Assistant Professor at the [Yau Mathematical Sciences Center](https://ymsc.tsinghua.edu.cn/en/) (YMSC), Tsinghua University, in Beijing.
 
-Prior to this, I was a postdoc at Texas A&M University working with [Guoliang Yu](https://www.math.tamu.edu/directory/formalpg.php?user=guoliangyu). I received my Ph.D. in December 2018 from the University of Adelaide under the direction of [Mathai Varghese](http://www.maths.adelaide.edu.au/mathai.varghese/) and [Hang Wang](https://math.ecnu.edu.cn/~wanghang/intro_c.html?language=2&id=204).
+Prior to this, I was a postdoc at [Texas A&M University](https://artsci.tamu.edu/mathematics/) working with [Guoliang Yu](https://artsci.tamu.edu/mathematics/contact/profiles/guoliang-yu.html). I received my Ph.D. in December 2018 from the University of Adelaide under the direction of [Mathai Varghese](https://adelaide.edu.au/people/mathai.varghese) and [Hang Wang](https://pure.ecnu.edu.cn/en/persons/hang-wang-2/).
 
-I am interested in index theory, K-theory, and their connections to geometry, topology, and group theory.
+My mathematical interests are in index theory, K-theory, and their connections to geometry, topology, and group theory.
+
+Papers are listed under [Research](/writing/), and lecture notes for some of my courses are under [Notes](/notes/#lectures).
 
 <video controls playsinline style="max-width:100%; height:auto; border-radius:6px; margin:1em 0;">
   <source src="{{ '/files/Another.mov' | relative_url | uri_escape }}" type="video/mp4">
   Your browser does not support the video tag.
 </video>
+<span style="font-size:0.9em; color:#7A7A7A;">Novak Djokovic on the index.</span>
