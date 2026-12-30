@@ -16,6 +16,12 @@ redirect_from:
 
 <hr style="height:1pt; visibility:hidden;" />
 
-[Flags of the world](/map.html)
+<div style="display:flex; align-items:center; gap:18px; margin-bottom:18px;">
+  <a href="/map.html"><img src="/images/games/flags.jpg" alt="Flags of the world: world map with Australia's flag shown" style="height:110px; width:auto; border-radius:6px; border:1px solid #e3e5e7; display:block;"></a>
+  <a href="/map.html">Flags of the world</a>
+</div>
 
-[Memory game](/memory.html)
+<div style="display:flex; align-items:center; gap:18px; margin-bottom:18px;">
+  <a href="/memory.html"><img src="/images/games/memory.png" alt="Memory game: grid with white squares to remember" style="height:110px; width:auto; border-radius:6px; border:1px solid #e3e5e7; display:block;"></a>
+  <a href="/memory.html">Memory game</a>
+</div>
