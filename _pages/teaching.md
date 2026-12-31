@@ -27,9 +27,9 @@ I have lectured the following courses. See also the [Notes](/notes/#lectures) pa
 
 <span style="font-size:1.05em; font-weight:500; color:#4A78B5;">At Tsinghua</span>
 
-* Analysis I, Qiuzhen College (Fall 2024, Fall 2025)
+* Analysis I (Qiuzhen College, Fall 2024, Fall 2025)
 
-* Topics in Geometry and Topology: Index Theory, Qiuzhen College (Spring 2024, Spring 2025)
+* Topics in Geometry and Topology: Index Theory (Qiuzhen College, Spring 2024, Spring 2025)
 
 * Linear Algebra for Social Science (Fall 2022, Fall 2023)
 
