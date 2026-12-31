@@ -353,7 +353,7 @@ body:hover .visually-hidden button {
     @include clearfix();
     position: -webkit-sticky;
     position: sticky;
-    top: 6em; /* clear the fixed top menu bar */
+    top: calc(75px + 2em); /* top bar height + page top margin, so the sidebar never moves */
 
     > * {
       display: block;
