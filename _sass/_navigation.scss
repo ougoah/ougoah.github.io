@@ -209,7 +209,7 @@
       vertical-align: middle;
 
       &:first-child {
-        font-weight: 500;
+        font-weight: normal;
 
         a {
           margin-left: 0;
@@ -241,11 +241,10 @@
                 transform: scaleX(0); /* hide*/
       }
 
-      &:hover:before,
-      &.active:before {
+      &:hover:before {
         -webkit-transform: scaleX(1);
             -ms-transform: scaleX(1);
-                transform: scaleX(1); /* reveal on hover, and keep for the current page */
+                transform: scaleX(1); /* reveal*/
       }
     }
   }
@@ -440,10 +439,6 @@
       margin: 0 0.4rem;
     }
   }
-
-  .masthead__menu-item--lg {
-    padding-right: 0.5em;
-  }
 }
 
 @media screen and (max-width: 370px) {
@@ -456,10 +451,8 @@
   }
 }
 
-/* Only one underline at a time: while another menu link is hovered,
-   hide the current page's underline (it comes back when the mouse leaves) */
-.greedy-nav .visible-links:has(a:hover) a.active:not(:hover):before {
-  -webkit-transform: scaleX(0);
-      -ms-transform: scaleX(0);
-          transform: scaleX(0);
+/* The current page's menu link is bold */
+.greedy-nav .visible-links a.active {
+  font-weight: 600;
+  color: #1f2326;
 }
