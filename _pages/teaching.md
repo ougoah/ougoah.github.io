@@ -35,6 +35,7 @@ I have lectured the following courses. See also the [Notes](/notes/#lectures) pa
 
 * C\*-algebras (Spring 2023)
 
+<hr style="height:1pt; visibility:hidden;" />
 
 <span style="font-size:1.05em; font-weight:500; color:#4A78B5;">At Texas A&M</span>
 
