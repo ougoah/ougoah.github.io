@@ -16,6 +16,8 @@ redirect_from:
 <hr style="height:1.5px; border:0; background:linear-gradient(to right, #6F6F6F 0%, #B5B5B5 20%, transparent 50%);"/>
 </div>
 
+<hr style="height:1pt; visibility:hidden;" />
+
 I am a mathematician and AI scientist based in Melbourne, currently working at [i14](https://i14.ai). My research spans machine learning and pure mathematics.
 
 In machine learning, I study the foundations of language models, especially attention and memory, and how these models acquire understanding.
