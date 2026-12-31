@@ -17,15 +17,13 @@ redirect_from:
 </div>
 
 
-I am a mathematician and AI scientist based in Melbourne, currently working at [i14](https://i14.ai). My research spans machine learning and pure mathematics.
+I work at [i14](https://i14.ai), based in Melbourne. I do research in machine learning and mathematics.
 
-In machine learning, I study the foundations of language models, especially attention and memory, and how these models acquire understanding.
+In machine learning, I like to think about attention and memory, and how understanding comes about. In mathematics, I am interested in index theory and K-theory, along with their various connections to other parts of mathematics.
 
-In pure mathematics, I work on index theory, K-theory, and their connections to geometry, topology, and group theory.
+I have previously been a faculty member at the [Yau Mathematical Sciences Center](https://ymsc.tsinghua.edu.cn/en/) (YMSC) at Tsinghua University, and before that a postdoc at [Texas A&M University](https://artsci.tamu.edu/mathematics/). I received my PhD in 2018 from the University of Adelaide.
 
-From 2022 to 2026, I was an Assistant Professor at the [Yau Mathematical Sciences Center](https://ymsc.tsinghua.edu.cn/en/) (YMSC) at Tsinghua University in Beijing. Before that, I was a postdoctoral researcher at [Texas A&M University](https://artsci.tamu.edu/mathematics/), working with [Guoliang Yu](https://artsci.tamu.edu/mathematics/contact/profiles/guoliang-yu.html). I received my Ph.D. from the University of Adelaide in 2018, under the supervision of [Mathai Varghese](https://adelaide.edu.au/people/mathai.varghese) and [Hang Wang](https://pure.ecnu.edu.cn/en/persons/hang-wang-2/).
-
-My papers are listed under [Research](/research/), and lecture notes for some of my courses are under [Notes](/notes/#lectures).
+Here's an amusing tidbit from another universe for fellow index-theorists:
 
 <video controls playsinline style="display:block; max-width:94%; height:auto; border-radius:6px; margin:1em 0;">
   <source src="{{ '/files/Another.mov' | relative_url | uri_escape }}" type="video/mp4">
