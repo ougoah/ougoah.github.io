@@ -7,7 +7,7 @@ redirect_from:
 ---
 <style>
 /* slightly tighter spacing between courses */
-.page__content ul li p { margin-bottom: 0.6em; }
+.page__content ul li p { margin-bottom: 0.9em; }
 </style>
 
   
