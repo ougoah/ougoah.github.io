@@ -413,10 +413,10 @@
   position: sticky;
   z-index: 5;
   background: #fff;
-  /* keep the rule's bottom margin inside the white block, so scrolled text
-     disappears a little below the line (layout below is unchanged) */
-  padding-bottom: 1px;
-  margin-bottom: -1px;
+  /* white space below the rule, so scrolled text disappears a little
+     below the line (the negative margin keeps the layout unchanged) */
+  padding-bottom: 14px;
+  margin-bottom: -14px;
 
   /* desktop: below the 75px top bar; title text level with the top of the photo */
   @include breakpoint($large) {
