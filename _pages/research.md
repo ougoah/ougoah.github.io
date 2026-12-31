@@ -61,8 +61,6 @@ redirect_from:
 
 <div id="mathematics" style="margin:0 0 1.2em 0;"><span style="font-size:1.25em; font-weight:600;">Mathematics</span></div>
 
-<span style="font-size:1.05em; font-weight:500; color:#4A78B5;">Research articles</span>  
-
 * <span class="pub-year">2026</span> Quantitative K-homology of uniform Roe algebras (with C. Wang and G. Yu)  
 [arXiv](https://arxiv.org/abs/2610.34050)&nbsp;<span style="color:#E7E7E7;">\|</span>&nbsp;
 
@@ -129,12 +127,6 @@ In <span style="font-weight:410">Perspectives on Scalar Curvature</span>, Eds. M
 * <span class="pub-year">2018</span> Positive scalar curvature and Callias-type index theorems for proper actions  
 <span style="font-weight:410">Bulletin of the Australian Mathematical Society</span>  
 [journal](https://www.cambridge.org/core/journals/bulletin-of-the-australian-mathematical-society/article/positive-scalar-curvature-and-calliastype-index-theorems-for-proper-actions/E00F408F43847215516DD8296E2477D2)
-
-<hr style="height:1pt; visibility:hidden;" />
-
-
-<span style="font-size:1.05em; font-weight:500; color:#4A78B5;">Other articles</span>
-
 
 * <span class="pub-year">2017</span> A Poincaré duality in K-theory  
 <span style="font-weight:410">Australian Mathematical Society Gazette</span>  
