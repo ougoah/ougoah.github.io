@@ -405,3 +405,12 @@
     max-width: 680px;
   }
 }
+
+/* Page titles stay just below the top bar while scrolling */
+.page-title {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 75px;
+  z-index: 5;
+  background: #fff;
+}
