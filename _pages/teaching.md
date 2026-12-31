@@ -27,25 +27,19 @@ I have taught the following courses. Lecture notes for some of them are availabl
 
 <span style="font-size:1.05em; font-weight:500; color:#4A78B5;">At Tsinghua</span>
 
-* Analysis I, Fall 2025 (Qiuzhen College)
+* Analysis I, Qiuzhen College (Fall 2024, Fall 2025)
 
-* Topics in Geometry and Topology: Index Theory, Spring 2025 (Qiuzhen College)
+* Topics in Geometry and Topology: Index Theory, Qiuzhen College (Spring 2024, Spring 2025)
 
-* Analysis I, Fall 2024 (Qiuzhen College)
-  
-* Topics in Geometry and Topology: Index Theory, Spring 2024 (Qiuzhen College)
+* Linear Algebra for Social Science (Fall 2022, Fall 2023)
 
-* Linear Algebra for Social Science, Fall 2023
-
-* C\*-algebras, Spring 2023
-
-* Linear Algebra for Social Science, Fall 2022
+* C\*-algebras (Spring 2023)
 
 
 <span style="font-size:1.05em; font-weight:500; color:#4A78B5;">At Texas A&M</span>
 
-* Math304 Linear Algebra, Spring 2020
+* Math304 Linear Algebra (Spring 2020)
 
-* Math311 Topics in Applied Mathematics I: Linear Algebra & Vector Calculus, Spring 2019
+* Math311 Topics in Applied Mathematics I: Linear Algebra & Vector Calculus (Spring 2019)
 
-* Math152 Calculus II, Fall 2018
+* Math152 Calculus II (Fall 2018)
