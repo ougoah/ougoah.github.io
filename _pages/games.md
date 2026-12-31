@@ -16,7 +16,6 @@ redirect_from:
 <hr style="height:1.5px; border:0; background:linear-gradient(to right, #6F6F6F 0%, #B5B5B5 20%, transparent 50%);"/>
 </div>
 
-<hr style="height:1pt; visibility:hidden;" />
 
 <div style="display:flex; align-items:center; gap:18px; margin-bottom:18px;">
   <a href="/map.html"><img src="/images/games/flags.jpg" alt="Flags of the world: world map with Australia's flag shown" style="height:110px; width:auto; border-radius:6px; border:1px solid #e3e5e7; display:block;"></a>

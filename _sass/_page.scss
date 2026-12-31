@@ -413,16 +413,15 @@
   position: sticky;
   z-index: 5;
   background: #fff;
-  /* white space below the rule, so scrolled text disappears a little
-     below the line (the negative margin keeps the layout unchanged) */
-  padding-bottom: 14px;
-  margin-bottom: -14px;
+  /* a little white space below the rule, so scrolled text disappears
+     just below the line */
+  padding-bottom: 8px;
 
   /* desktop: below the 75px top bar; title text level with the top of the photo */
   @include breakpoint($large) {
     top: 75px;
     margin-top: -95.3px;
-    padding-top: 32px;
+    padding-top: 48px;
   }
 }
 
@@ -431,6 +430,6 @@
   .page-title {
     top: 62.5px;
     margin-top: -39.6px;
-    padding-top: 12px;
+    padding-top: 22px;
   }
 }

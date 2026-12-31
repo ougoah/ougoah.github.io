@@ -29,7 +29,6 @@ redirect_from:
 <hr style="height:1.5px; border:0; background:linear-gradient(to right, #6F6F6F 0%, #B5B5B5 20%, transparent 50%);"/>
 </div>
 
-<hr style="height:1pt; visibility:hidden;" />
 
 <div id="ai" style="margin:0 0 1.2em 0;"><span style="font-size:1.25em; font-weight:600;">Machine learning</span></div>
 
