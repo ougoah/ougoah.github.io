@@ -455,3 +455,11 @@
     }
   }
 }
+
+/* Only one underline at a time: while another menu link is hovered,
+   hide the current page's underline (it comes back when the mouse leaves) */
+.greedy-nav .visible-links:has(a:hover) a.active:not(:hover):before {
+  -webkit-transform: scaleX(0);
+      -ms-transform: scaleX(0);
+          transform: scaleX(0);
+}
