@@ -23,7 +23,7 @@ In machine learning, I like to think about attention and memory, and how underst
 
 I have previously been a faculty member at the [Yau Mathematical Sciences Center](https://ymsc.tsinghua.edu.cn/en/) (YMSC) at Tsinghua University, and before that a postdoc at [Texas A&M University](https://artsci.tamu.edu/mathematics/). I received my PhD in 2018 from the University of Adelaide.
 
-Here's an amusing tidbit from another universe for fellow index-theorists:
+Here's an amusing tidbit from another universe for fellow index-theorists (if you know you know!):
 
 <video controls playsinline style="display:block; max-width:94%; height:auto; border-radius:6px; margin:1em 0;">
   <source src="{{ '/files/Another.mov' | relative_url | uri_escape }}" type="video/mp4">
