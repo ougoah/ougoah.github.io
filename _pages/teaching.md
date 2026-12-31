@@ -5,6 +5,11 @@ author_profile: true
 redirect_from: 
   - /teaching.html
 ---
+<style>
+/* slightly tighter spacing between courses */
+.page__content ul li p { margin-bottom: 0.6em; }
+</style>
+
   
   
 <hr style="height:1pt; visibility:hidden;" />
