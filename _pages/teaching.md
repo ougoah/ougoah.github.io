@@ -16,7 +16,7 @@ redirect_from:
 </div>
 
 
-Lecture notes for some of these courses (Index Theory, Analysis I, Linear Algebra and C\*-algebras) are available on the [Notes](/notes/#lectures) page.
+I have taught the following courses. Lecture notes for some of them are available on the [Notes](/notes/#lectures) page.
 
 <hr style="height:1pt; visibility:hidden;" />
 
