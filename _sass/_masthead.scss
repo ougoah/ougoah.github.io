@@ -184,6 +184,11 @@
       &:hover {
         background: #f5f6f7;
       }
+
+      &.active {
+        font-weight: 500;
+        background: #f0f2f3;
+      }
     }
   }
 
