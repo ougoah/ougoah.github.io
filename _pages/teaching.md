@@ -21,7 +21,7 @@ redirect_from:
 </div>
 
 
-I have taught the following courses. Lecture notes for some of them are available on the [Notes](/notes/#lectures) page.
+I have lectured the following courses. See also the [Notes](/notes/#lectures) page.
 
 <hr style="height:1pt; visibility:hidden;" />
 
